@@ -29,7 +29,7 @@ sqlalchemy = "^2.1.9"
 asyncpg = "^0.32.0"
 gunicorn = "^26.0.0"
 alembic = "^1.20.1"
-faker = "40.54.0"
+faker = "40.63.0"
 psycopg2-binary = "^2.9.10"
 pydantic = {extras = ["email"], version = "^2.14.4"}
 black = "^26.10.1"
@@ -41,7 +41,7 @@ opentelemetry-instrumentation-fastapi = "^0.66b1"
 opentelemetry-exporter-otlp-proto-grpc = "^1.39.1"
 # The exporter only pulls in grpcio below Python 3.13, but its module imports grpc
 # unconditionally and the image runs Python 3.14, so depend on grpcio directly.
-grpcio = ">=1.85.3"
+grpcio = ">=1.85.4"
 opentelemetry-sdk = "^1.39.1"
 opentelemetry-instrumentation-sqlalchemy = "^0.66b1"
 opentelemetry-instrumentation-logging = "^0.66b1"
@@ -64,7 +64,7 @@ pytz = "^2026.6"
 postmarker = "^1.0"
 mako = "^1.4.3"
 uvicorn = "0.54.0"
-faststream = {extras = ["nats"], version = "^0.7.8"}
+faststream = {extras = ["nats"], version = "^0.7.9"}
 
 [tool.poetry.group.dev.dependencies]
 pytest = "^9.2.0"

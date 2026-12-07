@@ -60,7 +60,7 @@ fastapi-pagination = "^0.16.4"
 tessera-sdk = { git = "https://github.com/tesserahq/tessera-sdk-py.git", branch = "main" }
 python-slugify = "^9.2.0"
 pytz = "^2026.6"
-postmarker = "^1.0"
+postmarker = "^4.0"
 mako = "^1.4.3"
 uvicorn = "0.55.0"
 faststream = {extras = ["nats"], version = "^0.7.9"}

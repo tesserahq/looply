@@ -23,16 +23,16 @@ nats_worker = "run_nats_worker:main"
 
 [tool.poetry.dependencies]
 python = ">=3.14,<3.15"
-fastapi = "^0.167.0"
+fastapi = "^0.168.2"
 python-dotenv = "^1.2.3"
 sqlalchemy = "^2.1.10"
 asyncpg = "^0.32.0"
 alembic = "^1.20.1"
-faker = "40.69.0"
+faker = "40.83.0"
 psycopg2-binary = "^2.9.10"
 pydantic = {extras = ["email"], version = "^2.14.4"}
 black = "^26.12.0"
-ruff = "0.17.7"
+ruff = "0.17.8"
 pydantic-settings = "^2.16.4"
 python-jose = "^3.3.0"
 
@@ -40,12 +40,12 @@ opentelemetry-instrumentation-fastapi = "^0.66b1"
 opentelemetry-exporter-otlp-proto-grpc = "^1.39.1"
 # The exporter only pulls in grpcio below Python 3.13, but its module imports grpc
 # unconditionally and the image runs Python 3.14, so depend on grpcio directly.
-grpcio = ">=1.86.0"
+grpcio = ">=1.86.1"
 opentelemetry-sdk = "^1.39.1"
 opentelemetry-instrumentation-sqlalchemy = "^0.66b1"
 opentelemetry-instrumentation-logging = "^0.66b1"
 opentelemetry-instrumentation-requests = "^0.66b1"
-prometheus-client = ">=0.23.1"
+prometheus-client = ">=0.27.0"
 prometheus-fastapi-instrumentator = "^8.1.1"
 opentelemetry-instrumentation-celery = "0.66b1"
 
@@ -55,14 +55,14 @@ sqlalchemy-json = "^0.7.0"
 celery = "^5.7.0"
 rollbar = "^1.5.0"
 redis = ">=5.0.1,<8.0.0"
-fastapi-pagination = "^0.16.4"
+fastapi-pagination = "^0.17.0"
 # tessera-sdk = { path = "../tessera-sdk-py/", develop = true }
 tessera-sdk = { git = "https://github.com/tesserahq/tessera-sdk-py.git", branch = "main" }
 python-slugify = "^9.2.1"
 pytz = "^2026.6"
 postmarker = "^1.0"
 mako = "^1.4.3"
-uvicorn = "0.56.0"
+uvicorn = "0.58.0"
 faststream = {extras = ["nats"], version = "^0.7.9"}
 
 [tool.poetry.group.dev.dependencies]
